@@ -14,7 +14,7 @@
 <div align="center"><img src="assets/stats.svg" alt="Live GitHub activity" width="100%"/></div>
 
 <!--UPDATED_START-->
-<sub>Last refreshed automatically: **01 Dec 2026, 14:42** (Asia/Dhaka)</sub>
+<sub>Last refreshed automatically: **02 Dec 2026, 21:16** (Asia/Dhaka)</sub>
 <!--UPDATED_END-->
 
 ## About me
@@ -46,9 +46,9 @@
 <!--REPOS_START-->
 | Repository | About | Language | Stars |
 | --- | --- | --- | --- |
-| **[vespera-os](https://github.com/ArmanAhmedMiraj/vespera-os)** |  | CSS | ⭐ 0 |
-| **[agle](https://github.com/ArmanAhmedMiraj/agle)** |  | Kotlin | ⭐ 0 |
+| **[vespera-os](https://github.com/ArmanAhmedMiraj/vespera-os)** |  | JavaScript | ⭐ 0 |
 | **[ArmanAhmedMiraj](https://github.com/ArmanAhmedMiraj/ArmanAhmedMiraj)** |  | JavaScript | ⭐ 0 |
+| **[agle](https://github.com/ArmanAhmedMiraj/agle)** |  | Kotlin | ⭐ 0 |
 | **[EarthEcho](https://github.com/ArmanAhmedMiraj/EarthEcho)** |  | JavaScript | ⭐ 1 |
 | **[upay-trustflow](https://github.com/ArmanAhmedMiraj/upay-trustflow)** |  | Python | ⭐ 0 |
 | **[Ttender-Package-Builder](https://github.com/ArmanAhmedMiraj/Ttender-Package-Builder)** |  | JavaScript | ⭐ 0 |
@@ -59,12 +59,12 @@
 <!--COMMITS_START-->
 | When | Repo | What changed |
 | --- | --- | --- |
-| 01 Dec 2026, 14:40 | `vespera-os` | [feat: add design system, theme tokens and app shell layout](https://github.com/ArmanAhmedMiraj/vespera-os/commit/72b01a802e99b331b4a5f051e076133c9ad5f446) |
-| 01 Dec 2026, 14:34 | `vespera-os` | [chore: set up Vite project with Three.js](https://github.com/ArmanAhmedMiraj/vespera-os/commit/374ef1e8520441f63f69f7518b437b3d42f8db5d) |
+| 01 Dec 2026, 19:01 | `vespera-os` | [Write full README with screenshots of every feature, and fix number-key shortcuts](https://github.com/ArmanAhmedMiraj/vespera-os/commit/cb1e28ac179908ff2c4cc3f78765332437927518) |
+| 01 Dec 2026, 18:49 | `vespera-os` | [Add the VESPERA OS logo: evening-star mark, favicon and README banner](https://github.com/ArmanAhmedMiraj/vespera-os/commit/56ac3dcdaea17e20d30acb9dabc7fe5b68771b09) |
+| 01 Dec 2026, 18:44 | `vespera-os` | [Speed up the 3D map: lighter ocean shader and responsive camera controls](https://github.com/ArmanAhmedMiraj/vespera-os/commit/3e1bf4b6920b42ebcd4adaf0f885852cff1cec2d) |
+| 01 Dec 2026, 18:34 | `vespera-os` | [Zoom toward the cursor, realistic sea and storms, and day and night by time zone](https://github.com/ArmanAhmedMiraj/vespera-os/commit/246e78e0e3f368c65534f0c98ca076871dcf4046) |
 | 30 Nov 2026, 22:08 | `agle` | [Add team members to README](https://github.com/ArmanAhmedMiraj/agle/commit/ecaa722d6e61186917e9106a8001d27ef52b6928) |
 | 30 Nov 2026, 21:55 | `agle` | [Add direct APK download link to README](https://github.com/ArmanAhmedMiraj/agle/commit/0c7bbfc0a203bc76361091964df661747487d52a) |
-| 30 Nov 2026, 21:52 | `agle` | [Update README status](https://github.com/ArmanAhmedMiraj/agle/commit/ff2144e63ec842c8f2f3b53b826358f433a0bee7) |
-| 30 Nov 2026, 21:34 | `agle` | [Add instant alert popup with proof and help buttons](https://github.com/ArmanAhmedMiraj/agle/commit/2b51f01be3e20e98701984d1baa75c8f2ff2b79d) |
 <!--COMMITS_END-->
 
 <div align="center">
