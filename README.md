@@ -14,7 +14,7 @@
 <div align="center"><img src="assets/stats.svg" alt="Live GitHub activity" width="100%"/></div>
 
 <!--UPDATED_START-->
-<sub>Last refreshed automatically: **05 Dec 2026, 07:16** (Asia/Dhaka)</sub>
+<sub>Last refreshed automatically: **06 Dec 2026, 06:29** (Asia/Dhaka)</sub>
 <!--UPDATED_END-->
 
 ## About me
@@ -46,12 +46,12 @@
 <!--REPOS_START-->
 | Repository | About | Language | Stars |
 | --- | --- | --- | --- |
-| **[EarthEcho](https://github.com/ArmanAhmedMiraj/EarthEcho)** |  | JavaScript | ⭐ 1 |
+| **[Chashly](https://github.com/ArmanAhmedMiraj/Chashly)** |  | HTML | ⭐ 0 |
 | **[ArmanAhmedMiraj](https://github.com/ArmanAhmedMiraj/ArmanAhmedMiraj)** |  | JavaScript | ⭐ 0 |
+| **[EarthEcho](https://github.com/ArmanAhmedMiraj/EarthEcho)** |  | JavaScript | ⭐ 1 |
 | **[vespera-os](https://github.com/ArmanAhmedMiraj/vespera-os)** |  | JavaScript | ⭐ 0 |
 | **[agle](https://github.com/ArmanAhmedMiraj/agle)** |  | Kotlin | ⭐ 0 |
 | **[upay-trustflow](https://github.com/ArmanAhmedMiraj/upay-trustflow)** |  | Python | ⭐ 0 |
-| **[Ttender-Package-Builder](https://github.com/ArmanAhmedMiraj/Ttender-Package-Builder)** |  | JavaScript | ⭐ 0 |
 <!--REPOS_END-->
 
 ## Latest commits
@@ -59,12 +59,12 @@
 <!--COMMITS_START-->
 | When | Repo | What changed |
 | --- | --- | --- |
+| 05 Dec 2026, 23:04 | `Chashly` | [One-screen landing, layout polish, updated README and screenshots](https://github.com/ArmanAhmedMiraj/Chashly/commit/c6030626ae9a3f2a110fb44a13022da3eb2d8249) |
+| 05 Dec 2026, 23:01 | `Chashly` | [One-screen landing page](https://github.com/ArmanAhmedMiraj/Chashly/commit/c9d9d8f90bda49e1981c80550c3bf10b9c53939f) |
+| 05 Dec 2026, 22:54 | `Chashly` | [Polish layout: spacing, alignment, mobile top bar and tab bar](https://github.com/ArmanAhmedMiraj/Chashly/commit/4963961d022571c07f1848994e29e75bbe1002b6) |
+| 05 Dec 2026, 22:40 | `Chashly` | [Final UI redesign: landing page, grouped app navigation, new pages and README with screenshots](https://github.com/ArmanAhmedMiraj/Chashly/commit/09a863e93a68730b04d08b1e25675d162f29811c) |
 | 01 Dec 2026, 19:01 | `vespera-os` | [Write full README with screenshots of every feature, and fix number-key shortcuts](https://github.com/ArmanAhmedMiraj/vespera-os/commit/cb1e28ac179908ff2c4cc3f78765332437927518) |
 | 01 Dec 2026, 18:49 | `vespera-os` | [Add the VESPERA OS logo: evening-star mark, favicon and README banner](https://github.com/ArmanAhmedMiraj/vespera-os/commit/56ac3dcdaea17e20d30acb9dabc7fe5b68771b09) |
-| 01 Dec 2026, 18:44 | `vespera-os` | [Speed up the 3D map: lighter ocean shader and responsive camera controls](https://github.com/ArmanAhmedMiraj/vespera-os/commit/3e1bf4b6920b42ebcd4adaf0f885852cff1cec2d) |
-| 01 Dec 2026, 18:34 | `vespera-os` | [Zoom toward the cursor, realistic sea and storms, and day and night by time zone](https://github.com/ArmanAhmedMiraj/vespera-os/commit/246e78e0e3f368c65534f0c98ca076871dcf4046) |
-| 30 Nov 2026, 22:08 | `agle` | [Add team members to README](https://github.com/ArmanAhmedMiraj/agle/commit/ecaa722d6e61186917e9106a8001d27ef52b6928) |
-| 30 Nov 2026, 21:55 | `agle` | [Add direct APK download link to README](https://github.com/ArmanAhmedMiraj/agle/commit/0c7bbfc0a203bc76361091964df661747487d52a) |
 <!--COMMITS_END-->
 
 <div align="center">
