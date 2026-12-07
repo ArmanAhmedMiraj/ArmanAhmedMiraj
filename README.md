@@ -14,7 +14,7 @@
 <div align="center"><img src="assets/stats.svg" alt="Live GitHub activity" width="100%"/></div>
 
 <!--UPDATED_START-->
-<sub>Last refreshed automatically: **06 Dec 2026, 06:29** (Asia/Dhaka)</sub>
+<sub>Last refreshed automatically: **07 Dec 2026, 06:33** (Asia/Dhaka)</sub>
 <!--UPDATED_END-->
 
 ## About me
@@ -46,8 +46,8 @@
 <!--REPOS_START-->
 | Repository | About | Language | Stars |
 | --- | --- | --- | --- |
-| **[Chashly](https://github.com/ArmanAhmedMiraj/Chashly)** |  | HTML | ⭐ 0 |
 | **[ArmanAhmedMiraj](https://github.com/ArmanAhmedMiraj/ArmanAhmedMiraj)** |  | JavaScript | ⭐ 0 |
+| **[Chashly](https://github.com/ArmanAhmedMiraj/Chashly)** |  | HTML | ⭐ 0 |
 | **[EarthEcho](https://github.com/ArmanAhmedMiraj/EarthEcho)** |  | JavaScript | ⭐ 1 |
 | **[vespera-os](https://github.com/ArmanAhmedMiraj/vespera-os)** |  | JavaScript | ⭐ 0 |
 | **[agle](https://github.com/ArmanAhmedMiraj/agle)** |  | Kotlin | ⭐ 0 |
