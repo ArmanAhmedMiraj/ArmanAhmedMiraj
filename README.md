@@ -14,7 +14,7 @@
 <div align="center"><img src="assets/stats.svg" alt="Live GitHub activity" width="100%"/></div>
 
 <!--UPDATED_START-->
-<sub>Last refreshed automatically: **11 Dec 2026, 15:23** (Asia/Dhaka)</sub>
+<sub>Last refreshed automatically: **12 Dec 2026, 15:52** (Asia/Dhaka)</sub>
 <!--UPDATED_END-->
 
 ## About me
@@ -46,9 +46,9 @@
 <!--REPOS_START-->
 | Repository | About | Language | Stars |
 | --- | --- | --- | --- |
+| **[EarthEcho](https://github.com/ArmanAhmedMiraj/EarthEcho)** |  | JavaScript | ⭐ 1 |
 | **[ArmanAhmedMiraj](https://github.com/ArmanAhmedMiraj/ArmanAhmedMiraj)** |  | JavaScript | ⭐ 0 |
 | **[Chashly](https://github.com/ArmanAhmedMiraj/Chashly)** |  | HTML | ⭐ 0 |
-| **[EarthEcho](https://github.com/ArmanAhmedMiraj/EarthEcho)** |  | JavaScript | ⭐ 1 |
 | **[vespera-os](https://github.com/ArmanAhmedMiraj/vespera-os)** |  | JavaScript | ⭐ 0 |
 | **[agle](https://github.com/ArmanAhmedMiraj/agle)** |  | Kotlin | ⭐ 0 |
 | **[upay-trustflow](https://github.com/ArmanAhmedMiraj/upay-trustflow)** |  | Python | ⭐ 0 |
