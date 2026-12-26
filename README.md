@@ -14,7 +14,7 @@
 <div align="center"><img src="assets/stats.svg" alt="Live GitHub activity" width="100%"/></div>
 
 <!--UPDATED_START-->
-<sub>Last refreshed automatically: **26 Dec 2026, 05:09** (Asia/Dhaka)</sub>
+<sub>Last refreshed automatically: **27 Dec 2026, 04:18** (Asia/Dhaka)</sub>
 <!--UPDATED_END-->
 
 ## About me
@@ -59,12 +59,12 @@
 <!--COMMITS_START-->
 | When | Repo | What changed |
 | --- | --- | --- |
+| 26 Dec 2026, 12:21 | `EarthEcho` | [Link the AI trust page from the footer](https://github.com/ArmanAhmedMiraj/EarthEcho/commit/0fbcbde8262e1bb213c239afdef8d31757d40ee9) |
+| 26 Dec 2026, 12:13 | `EarthEcho` | [Redeploy to load the audit token](https://github.com/ArmanAhmedMiraj/EarthEcho/commit/08b0ad3fe163f1395066006ddae14525a29d1594) |
+| 26 Dec 2026, 12:08 | `EarthEcho` | [Remove the archived NISAR prototype and old submission references](https://github.com/ArmanAhmedMiraj/EarthEcho/commit/58cb4571f6051deded36a2dbe8ab1c92ac357238) |
+| 26 Dec 2026, 12:06 | `EarthEcho` | [Add guardrails, prompt library, audit log, knowledge graph and lakehouse](https://github.com/ArmanAhmedMiraj/EarthEcho/commit/accba90b4cf51eafb3381f29c28dfa563050b0de) |
 | 05 Dec 2026, 23:04 | `Chashly` | [One-screen landing, layout polish, updated README and screenshots](https://github.com/ArmanAhmedMiraj/Chashly/commit/c6030626ae9a3f2a110fb44a13022da3eb2d8249) |
 | 05 Dec 2026, 23:01 | `Chashly` | [One-screen landing page](https://github.com/ArmanAhmedMiraj/Chashly/commit/c9d9d8f90bda49e1981c80550c3bf10b9c53939f) |
-| 05 Dec 2026, 22:54 | `Chashly` | [Polish layout: spacing, alignment, mobile top bar and tab bar](https://github.com/ArmanAhmedMiraj/Chashly/commit/4963961d022571c07f1848994e29e75bbe1002b6) |
-| 05 Dec 2026, 22:40 | `Chashly` | [Final UI redesign: landing page, grouped app navigation, new pages and README with screenshots](https://github.com/ArmanAhmedMiraj/Chashly/commit/09a863e93a68730b04d08b1e25675d162f29811c) |
-| 01 Dec 2026, 19:01 | `vespera-os` | [Write full README with screenshots of every feature, and fix number-key shortcuts](https://github.com/ArmanAhmedMiraj/vespera-os/commit/cb1e28ac179908ff2c4cc3f78765332437927518) |
-| 01 Dec 2026, 18:49 | `vespera-os` | [Add the VESPERA OS logo: evening-star mark, favicon and README banner](https://github.com/ArmanAhmedMiraj/vespera-os/commit/56ac3dcdaea17e20d30acb9dabc7fe5b68771b09) |
 <!--COMMITS_END-->
 
 <div align="center">
