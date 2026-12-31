@@ -14,7 +14,7 @@
 <div align="center"><img src="assets/stats.svg" alt="Live GitHub activity" width="100%"/></div>
 
 <!--UPDATED_START-->
-<sub>Last refreshed automatically: **31 Dec 2026, 05:55** (Asia/Dhaka)</sub>
+<sub>Last refreshed automatically: **01 Jan 2027, 05:50** (Asia/Dhaka)</sub>
 <!--UPDATED_END-->
 
 ## About me
